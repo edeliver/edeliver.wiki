@@ -26,7 +26,7 @@ e.g. like that:
 
 `[ -f ~/.profile ] && source ~/.profile` and `set -e` are optional but edeliver default. 
 
-`cd $DELIVER_TO` is required to enter the build directory.
+`cd $BUILD_AT` is required to enter the build directory.
 
 After that any command can be invoked to execute additional build tasks, e.g. like `npm install`.
 
