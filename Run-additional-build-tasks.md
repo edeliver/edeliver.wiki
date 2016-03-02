@@ -12,9 +12,9 @@ e.g. like that:
     __sync_remote " # runs the commands on the build host
       [ -f ~/.profile ] && source ~/.profile # load profile (optional)
       set -e # fail if any command fails (recommended)
-      cd \"$BUILD_AT\" # enter the build directory on the build host (required)
+      cd '$BUILD_AT' # enter the build directory on the build host (required)
       # run your custom task
-      APP=\"$APP\" MIX_ENV=\"$TARGET_MIX_ENV\" $MIX_CMD phoenix.digest
+      APP='$APP' MIX_ENV='$TARGET_MIX_ENV' $MIX_CMD phoenix.digest
     "
   }
 ```
