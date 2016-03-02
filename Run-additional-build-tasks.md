@@ -13,6 +13,8 @@ e.g. like that:
       [ -f ~/.profile ] && source ~/.profile # load profile (optional)
       set -e # fail if any command fails (recommended)
       cd '$BUILD_AT' # enter the build directory on the build host (required)
+      # prepare something
+      mkdir -p priv/static # required by the phoenix.digest task
       # run your custom task
       APP='$APP' MIX_ENV='$TARGET_MIX_ENV' $MIX_CMD phoenix.digest $SILENCE
     "
@@ -51,4 +53,3 @@ __Other__ pre- / post**hooks** are:
 
 
 If you want to run your task also during development, use an [exrm](https://github.com/bitwalker/exrm) [plugin](http://hexdocs.pm/exrm/ReleaseManager.Plugin.html). 
-
