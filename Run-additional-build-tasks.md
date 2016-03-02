@@ -14,7 +14,7 @@ e.g. like that:
       set -e # fail if any command fails (recommended)
       cd '$BUILD_AT' # enter the build directory on the build host (required)
       # run your custom task
-      APP='$APP' MIX_ENV='$TARGET_MIX_ENV' $MIX_CMD phoenix.digest
+      APP='$APP' MIX_ENV='$TARGET_MIX_ENV' $MIX_CMD phoenix.digest $SILENCE
     "
   }
 ```
@@ -28,7 +28,9 @@ e.g. like that:
 
 `cd $BUILD_AT` is required to enter the build directory.
 
-After that any command can be invoked to execute additional build tasks, e.g. like `npm install`.
+`$SILENCE` redirects the output to `/dev/null` unless `--verbose` option is used.
+
+After that any command can be invoked to execute additional build tasks, e.g. like `phoenix.digest` or `npm install`.
 
 __Other__ pre- / post**hooks** are:
 
@@ -49,5 +51,4 @@ __Other__ pre- / post**hooks** are:
 
 
 If you want to run your task also during development, use an [exrm](https://github.com/bitwalker/exrm) [plugin](http://hexdocs.pm/exrm/ReleaseManager.Plugin.html). 
-
 
