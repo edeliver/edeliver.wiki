@@ -8,4 +8,6 @@
 
 [>> Automatically update release versions when building by appending (git) metadata](https://github.com/boldpoker/edeliver/wiki/Auto-Versioning)
 
+[>> Configuration (.deliver-config)](https://github.com/boldpoker/edeliver/wiki/Configuration-(.deliver-config))
+
 [>> Build releases faster (but not safer)](https://github.com/boldpoker/edeliver/wiki/Faster-builds)
