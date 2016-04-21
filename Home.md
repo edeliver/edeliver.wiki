@@ -6,4 +6,6 @@
 
 [>> Extend edeliver (config) to fit your needs](https://github.com/boldpoker/edeliver/wiki/Extend-edeliver-(config)-to-fit-your-needs)
 
+[>> Automatically update release versions when building by appending (git) metadata](https://github.com/boldpoker/edeliver/wiki/Auto-Versioning)
+
 [>> Build releases faster (but not safer)](https://github.com/boldpoker/edeliver/wiki/Faster-builds)
