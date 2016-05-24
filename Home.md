@@ -11,3 +11,5 @@
 [>> Configuration (.deliver-config)](https://github.com/boldpoker/edeliver/wiki/Configuration-(.deliver-config))
 
 [>> Build releases faster (but not safer)](https://github.com/boldpoker/edeliver/wiki/Faster-builds)
+
+[>> Build and Deploy Umbrella Projects](https://github.com/boldpoker/edeliver/wiki/Umbrella-Projects)
