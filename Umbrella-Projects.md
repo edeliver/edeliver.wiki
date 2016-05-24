@@ -58,5 +58,8 @@ This should be done for all umbrella projects to be able to generate upgrade ins
     |> String.rstrip
   end
 ```
+
+You can find more examples how to automatically add metadata to the version in the [`Mix.Tasks.Release.Version`](https://github.com/boldpoker/edeliver/blob/master/lib/mix/tasks/release_version.ex) task.
+
 -----
 Examples are taken from the [exrm umbrella test project](https://github.com/bitwalker/exrm-umbrella-test).
