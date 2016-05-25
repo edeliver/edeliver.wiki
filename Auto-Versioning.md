@@ -21,7 +21,7 @@ Notice: This feature cannot be used in conjunction with the `--skip-mix-clean` c
   # creates version 1.0.0+82a5834-3027
 ```
 
-##### Append other metadata: git branch or build date
+##### Append other metadata: git branch, build date or mix env
 
 ```sh
   mix release.version show
@@ -34,6 +34,8 @@ Notice: This feature cannot be used in conjunction with the `--skip-mix-clean` c
   # creates version 1.0.0+20160414
   mix edeliver build upgrade --auto-version=git-revision+build-date
   # creates version 1.0.0+82a5834-20160414
+  MIX_ENV=staging mix edeliver build release --auto-version=mix-env+git-revision
+  # creates version 1.0.0+staging-82a5834
 ```
 
 ##### Append metadata to version permanentely
