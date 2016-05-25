@@ -13,3 +13,5 @@
 [>> Build releases faster (but not safer)](https://github.com/boldpoker/edeliver/wiki/Faster-builds)
 
 [>> Build and Deploy Umbrella Projects](https://github.com/boldpoker/edeliver/wiki/Umbrella-Projects)
+
+[>> Access Private Dependencies on the Build Host](https://github.com/boldpoker/edeliver/wiki/Private-Dependencies)
