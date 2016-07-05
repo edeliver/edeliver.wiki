@@ -67,7 +67,7 @@ You can find more examples how to automatically add metadata to the version in t
 
 ##### Prepare Umbrella Projects
 
-Depending on the [exrm](https://github.com/bitwalker/exrm) version or the release tool your are using, it might be necessary to manually __fetch the dependencies of the umbrella projects and__ also to __compile them__. This can be done by using a [post hook](https://github.com/boldpoker/deliver/wiki/Run-additional-build-tasks) like this:
+Depending on the [exrm](https://github.com/bitwalker/exrm) version or the release tool your are using, it might be necessary to manually __fetch the dependencies of the umbrella projects and__ also to __compile them__. This can be done by using a [post hook](https://github.com/boldpoker/edeliver/wiki/Run-additional-build-tasks) like this:
 
 ```bash
 # .deliver/config
