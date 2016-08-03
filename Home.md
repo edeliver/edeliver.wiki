@@ -17,3 +17,5 @@
 [>> Mono-Repository / App in Subdirectory](https://github.com/boldpoker/edeliver/wiki/Mono-Repository---App-in-Subdirectory)
 
 [>> Access Private Dependencies on the Build Host](https://github.com/boldpoker/edeliver/wiki/Private-Dependencies)
+
+[>> Example Init Scripts](https://github.com/boldpoker/edeliver/wiki/Example-Init-Scripts)
