@@ -1,1 +1,0 @@
-See [closed issue #128](https://github.com/boldpoker/edeliver/issues/128) and [bitwalkers blog post](http://bitwalker.org/posts/2016-07-21-distillery-vs-exrm-vs-relx)
