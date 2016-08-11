@@ -15,7 +15,7 @@ end
  - create initial config by running `mix release.init`
  - edit the config at `rel/config.exs`, according to the [distillery documentation](https://hexdocs.pm/distillery/configuration.html)
  - remove the `rel` dir from your `.gitignore` and add `rel/<your-apps>`
- - commit the configuration: `git add rel/config.exs .gitignore && git commit -m "..."`
+ - add the configuration file and changed `.gitignore` to your repository
  - convert existing [exrm plugins](https://hexdocs.pm/exrm/ReleaseManager.Plugin.html) to [distillery plugins](https://hexdocs.pm/distillery/Mix.Releases.Plugin.html)
 
 For [umbrella projects](https://hexdocs.pm/distillery/umbrella-projects.html) it might be required that some paths needs to be adjusted because they are built and generated at the root folder of the project. In addition all umbrella releases are built separately.
