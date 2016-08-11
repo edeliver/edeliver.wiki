@@ -19,3 +19,5 @@
 [>> Access Private Dependencies on the Build Host](https://github.com/boldpoker/edeliver/wiki/Private-Dependencies)
 
 [>> Example Init Scripts](https://github.com/boldpoker/edeliver/wiki/Example-Init-Scripts)
+
+[>> Upgrade from exrm to distillery as build tool](https://github.com/boldpoker/edeliver/wiki/Upgrade-from-exrm-to-distillery-as-build-tool)
