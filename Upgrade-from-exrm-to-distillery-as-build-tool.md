@@ -18,6 +18,6 @@ end
  - add the configuration file and changed `.gitignore` to your repository
  - convert existing [exrm plugins](https://hexdocs.pm/exrm/ReleaseManager.Plugin.html) to [distillery plugins](https://hexdocs.pm/distillery/Mix.Releases.Plugin.html)
 
-For [umbrella projects](https://hexdocs.pm/distillery/umbrella-projects.html) it might be required that some paths needs to be adjusted because they are built and generated at the root folder of the project. In addition all umbrella releases are built separately.
+For [umbrella projects](https://hexdocs.pm/distillery/umbrella-projects.html) it might be required that some paths need to be adjusted because releases are built and generated at the root folder of the project now. In addition all umbrella releases are built separately.
 
 See also [closed issue #128](https://github.com/boldpoker/edeliver/issues/128).
