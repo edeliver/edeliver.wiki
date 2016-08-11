@@ -6,10 +6,11 @@
 defp deps do
   [ ...
     {:distillery, ">= 0.9.0", warn_missing: false},
-    {:edeliver, ">= 1.3.0"},
+    {:edeliver, ">= 1.4.0"},
   ]
 end
 ```
+ - ensure that you are using edeliver version `>= 1.4.0`
  - run `mix do deps.clean exrm, deps.get distillery, mix deps.compile`
  - create initial config by running `mix release.init`
  - edit the config at `rel/config.exs`, according to the [distillery documentation](https://hexdocs.pm/distillery/configuration.html)
