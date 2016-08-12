@@ -11,7 +11,7 @@ defp deps do
 end
 ```
  - ensure that you are using edeliver version `>= 1.4.0`
- - run `mix do deps.clean --unlock --unused, deps.get, mix deps.compile`
+ - run `mix do deps.clean --unlock --unused, deps.get, deps.compile`
  - create initial config by running `mix release.init`
  - edit the config at `rel/config.exs`, according to the [distillery documentation](https://hexdocs.pm/distillery/configuration.html)
  - remove the `rel` dir from your `.gitignore` and add `rel/<your-apps>`
