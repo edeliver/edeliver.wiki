@@ -124,7 +124,7 @@ Then number of commits can be adjusted by the `VERSION_INFO_LAST_COMMITS` env / 
   # creates version 1.2.4
   mix edeliver build release --increment-version=minor
   # creates version 1.3.0
-  mix edeliver build release --increment-version=minor
+  mix edeliver build release --increment-version=major
   # creates version 2.0.0
   mix edeliver build release --set-version=1.3.0-beta.1
   # creates version 1.3.0-beta.1
