@@ -21,3 +21,5 @@
 [>> Example Init Scripts](https://github.com/boldpoker/edeliver/wiki/Example-Init-Scripts)
 
 [>> Upgrade from exrm to distillery as build tool](https://github.com/boldpoker/edeliver/wiki/Upgrade-from-exrm-to-distillery-as-build-tool)
+
+[>> Serving static assets from nginx/apache proxy](https://github.com/boldpoker/edeliver/wiki/Symlink-static-for-nginx-or-apache)
