@@ -2,7 +2,7 @@
 
 ##### Selecting the Main Application
 
-To be able to build and deploy releases and hot code upgrades for [umbrella projects](http://elixir-lang.org/getting-started/mix-otp/dependencies-and-umbrella-apps.html) you __need to set__ the `RELEASE_DIR` env in the `./deliver/config` to:
+To be able to build and deploy releases and hot code upgrades for [umbrella projects](http://elixir-lang.org/getting-started/mix-otp/dependencies-and-umbrella-apps.html) you __need to set__ the `RELEASE_DIR` env in the `./.deliver/config` to:
 
 ```bash
 # .deliver/config
