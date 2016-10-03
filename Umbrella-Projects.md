@@ -105,7 +105,7 @@ if [[ "$APP" = "my-umbrella-app" ]]; then
   BUILD_AT="${BUILD_AT}/apps/${APP}"
 fi
 
-# set the build directory to the actually git directory
+# set the build directory to the actual git directory
 pre_init_app_remotely() {
   [[ "$APP" = "my-umbrella-app" ]] && set_git_project_directory
 }
