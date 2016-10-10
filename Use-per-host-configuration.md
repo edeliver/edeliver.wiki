@@ -151,5 +151,5 @@ install the different configs on the different hosts:
 
 #### caveats
 
- - you can't embed updated configs into your release. you must set the new config in the relup instrunctions file in addition to updating the configs on the host
- - additional configs added to a linked `vm.args` are lost after a hot code upgrade. these configs must be reloaded after a hot code upgrade
+ - You can't embed updated configs into your release. You must set the new config in the relup instructions file in addition to updating the configs on the host
+ - Additional configs added to a linked `vm.args` are lost after a hot code upgrade. These configs must be reloaded after a hot code upgrade
