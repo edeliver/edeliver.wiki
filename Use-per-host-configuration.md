@@ -13,7 +13,7 @@ is __more flexible__ because you can also set argments for the beam process and 
 configs. 
 
 The `sys.config` and `vm.args` files are placed as __link into__ the release / upgrade __`tar.gz`__
-and can be found in the deployed release at `$DELIVER_TO/$APP/releases/$VERSION/sys.config` or `$DELIVER_TO/$APP/releases/$VERSION/sys.config`. The `sys.config` file is __usually generated__ during compile time from the `$APP/config/config.exs` merged with the `$APP/config/production.exs` and is __replaced by the link__.
+and can be found in the deployed release at `$DELIVER_TO/$APP/releases/$VERSION/sys.config` or `$DELIVER_TO/$APP/releases/$VERSION/vm.args`. The `sys.config` file is __usually generated__ during compile time from the `$APP/config/config.exs` merged with the `$APP/config/production.exs` and is __replaced by the link__.
 The generated `sys.config` __can be used as template__ for the custom configs used as link destination
 on each host. Same with the `vm.args` which is generated with default arguments.
 
