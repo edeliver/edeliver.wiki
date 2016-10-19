@@ -9,7 +9,7 @@ by setting the env `LINK_SYS_CONFIG=/path/to/sys.config` in the `.deliver/config
 `LINK_VM_ARGS=/path/to/vm.args`in the `.deliver/config`
 
 Linking the __`sys.config`__ should be __sufficient for the most needs__. Linking `vm.args` 
-is __more flexible__ because you can also set argments for the beam process and even load additional
+is __more flexible__ because you can also set arguments for the beam process and even load additional
 configs. 
 
 The `sys.config` and `vm.args` files are placed as __link into__ the release / upgrade __`tar.gz`__
