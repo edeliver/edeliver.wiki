@@ -2,7 +2,7 @@ If you want to embed __configuration containing secrets / credentials__ into the
 
 If you use __different credentials for different deploy hosts or__ different deploy __destinations__ (production / staging) - or different configuration in general - one option is to [__link__ the sys.config or vm.args](https://github.com/boldpoker/edeliver/wiki/Use-per-host-configuration). Which means __not embedding__ them __but installing them on the deploy hosts__.
 
-If the __configuration__ including the secret credentials __is the same for all deploy hosts or__ you __deploy only to a single host__ you can also use a [pre hook](https://github.com/boldpoker/edeliver/wiki/Run-additional-build-tasks) to __copy the secret credentials__ from your development machine to the build host __when builing the release__:
+If the __configuration__ including the secret credentials __is the same for all deploy hosts or__ you __deploy only to a single host__ you can also use a [pre hook](https://github.com/boldpoker/edeliver/wiki/Run-additional-build-tasks) to __copy the secret credentials__ from your development machine to the build host __when building the release__:
 
 
 ```elixir
