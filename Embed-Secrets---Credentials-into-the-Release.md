@@ -33,7 +33,7 @@ echo ".secret/production.secret.exs" >> .gitignore
 # .deliver/config
 
 pre_erlang_get_and_update_deps() {
-  # copy it from the local machine to the build host when builing
+  # copy it from the local machine to the build host when building
   local _local_secret_config_file=".secret/production.secret.exs"
   if [ "$TARGET_MIX_ENV" = "prod" ]; then
     status "Copying '$_local_secret_config_file' file to build host"
