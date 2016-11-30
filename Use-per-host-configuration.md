@@ -149,6 +149,15 @@ install the different configs on the different hosts:
    }]  
 ```
 
+#### linking with distillery
+In order to link either `sys.config` or `vm.args` while using the distillery release generator, you must add the `LinkConfig` plugin to the `rel/config.exs` distillery config:
+```
+environment :prod do
+  ..
+  plugin Releases.Plugin.LinkConfig
+end
+```
+
 #### caveats
 
  - You can't embed updated configs into your release. You must set the new config in the relup instructions file in addition to updating the configs on the host
