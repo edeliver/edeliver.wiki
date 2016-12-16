@@ -21,3 +21,26 @@ export HOME
 pre-start exec /bin/sh /home/deploy/example_phoenix/bin/example_phoenix start
 post-stop exec /bin/sh /home/deploy/example_phoenix/bin/example_phoenix stop
 ```
+
+* Systemd (Ubuntu)
+
+```
+[Unit]
+Description=example_phoenix
+After=network.target
+
+[Service]
+Type=forking
+TimeoutSec=120
+User=deploy
+Group=deploy
+Restart=on-failure
+
+Environment=HOME=/home/deploy/example_phoenix
+
+ExecStart= /home/deploy/example_phoenix/bin/example_phoenix start
+ExecStop= /home/deploy/example_phoenix/bin/example_phoenix stop
+
+[Install]
+WantedBy=multi-user.target
+```
