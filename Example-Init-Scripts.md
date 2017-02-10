@@ -30,15 +30,13 @@ Description=example_phoenix
 After=network.target
 
 [Service]
-Type=forking
-TimeoutSec=120
 User=deploy
 Group=deploy
 Restart=on-failure
 
 Environment=HOME=/home/deploy/example_phoenix
 
-ExecStart= /home/deploy/example_phoenix/bin/example_phoenix start
+ExecStart= /home/deploy/example_phoenix/bin/example_phoenix foreground
 ExecStop= /home/deploy/example_phoenix/bin/example_phoenix stop
 
 [Install]
