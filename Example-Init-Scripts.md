@@ -34,9 +34,10 @@ User=deploy
 Group=deploy
 Restart=on-failure
 
+Type=forking
 Environment=HOME=/home/deploy/example_phoenix
-
-ExecStart= /home/deploy/example_phoenix/bin/example_phoenix foreground
+EnvironmentFile=/home/deploy/example_phoenix.env # For environment variables like REPLACE_OS_VARS=true
+ExecStart= /home/deploy/example_phoenix/bin/example_phoenix start
 ExecStop= /home/deploy/example_phoenix/bin/example_phoenix stop
 
 [Install]
