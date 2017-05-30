@@ -109,8 +109,7 @@ install the different configs on the different hosts:
   # /etc/my_app/logging.config on production host 1
   # configuration must be erlang terms, see:
   # http://www.erlang.org/doc/man/config.html
-  [
-  {logger,
+  [{logger,
      [{console, [{level,error}]},
       {truncate, 1073741824}]
   }].
@@ -118,8 +117,7 @@ install the different configs on the different hosts:
 
 ```erlang
   # /etc/my_app/logging.config on staging 1
-  [
-  {logger,
+  [{logger,
      [{console, [{level,debug}]},
       {truncate, 1048576}]
    }].
