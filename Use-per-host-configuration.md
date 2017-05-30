@@ -41,7 +41,7 @@ install the different configs on the different hosts:
        {username,<<"master_user">>},
        {hostname,<<"master.server">>}]
     }]
-   }]  
+   }].
 ```
 
 ```erlang
@@ -53,7 +53,7 @@ install the different configs on the different hosts:
        {username,<<"slave_user">>},
        {hostname,<<"slave.server">>}]
     }]
-   }]  
+   }].
 ```
 
 ```erlang
@@ -65,7 +65,7 @@ install the different configs on the different hosts:
        {username,<<"test_user">>},
        {hostname,<<"test.server">>}]
     }]
-   }]  
+   }].
 ```
 
 and deploy the release.
@@ -112,8 +112,8 @@ install the different configs on the different hosts:
   [
   {logger,
      [{console, [{level,error}]},
-      {truncate, 1073741824}]}]
-   }]  
+      {truncate, 1073741824}]
+  }].
 ```
 
 ```erlang
@@ -121,8 +121,8 @@ install the different configs on the different hosts:
   [
   {logger,
      [{console, [{level,debug}]},
-      {truncate, 1048576}]}]
-   }]  
+      {truncate, 1048576}]
+   }].
 ```
 
 ```erlang
@@ -134,7 +134,7 @@ install the different configs on the different hosts:
        {username,<<"master_user">>},
        {hostname,<<"master.server">>}]
     }]
-   }]  
+   }].
 ```
 
 ```erlang
@@ -146,7 +146,7 @@ install the different configs on the different hosts:
        {username,<<"test_user">>},
        {hostname,<<"test.server">>}]
     }]
-   }]  
+   }].
 ```
 
 #### linking with distillery
