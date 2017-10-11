@@ -38,7 +38,7 @@ This options can be set in the `.deliver/config` file to use the command line op
 | `SKIP_MIX_CLEAN=boolean`              | `--skip-mix-clean`   | don't clean compiled output when building     |
 | `SKIP_RELUP_MODIFICATIONS=boolean`    | `--skip-relup-mod`   | don't modify relup automatically              |
 | `START_DEPLOY=boolean`                | `--start-deploy`     | (re-) start node(s) after deploy              |
-| `TARGET_MIX_ENV=prod|dev|...`         | `--mix-env=...`      | build with custom `MIX_ENV`                   |
+| `TARGET_MIX_ENV=prod\|dev\|...`       | `--mix-env=...`      | build with custom `MIX_ENV`                   |
 
 Passing any of that arguments to edeliver overrides the value set in the config file.
 Try also `edeliver help build release`, `edeliver help build upgrade` or `edeliver help deploy release` for more information.
@@ -49,12 +49,12 @@ Try also `edeliver help build release`, `edeliver help build upgrade` or `edeliv
 This environment variables are set by edeliver and can be used `.deliver/config` file to adjust something:
 
 
-| environment variable  | possible values         |
-|-----------------------|-------------------------|
-| `$MODE`               | `verbose|compact|debug` |
-| `$VERBOSE`            | `true|false`            |
-| `$SILENCE`            | `true|false`            |
-| `$DEPLOY_ENVIRONMENT` | `staging|production`    |
-| `$NODE_ENVIRONMENT`   | `staging|production`    |
+| environment variable  | possible values          |
+|-----------------------|--------------------------|
+| `$MODE`               | `verbose\|compact\|debug`|
+| `$VERBOSE`            | `true\|false`            |
+| `$SILENCE`            | `true\|false`            |
+| `$DEPLOY_ENVIRONMENT` | `staging\|production`    |
+| `$NODE_ENVIRONMENT`   | `staging\|production`    |
 
 See also [Extend edeliver (config) to fit your needs](https://github.com/boldpoker/edeliver/wiki/Extend-edeliver-(config)-to-fit-your-needs) to see some use cases.
