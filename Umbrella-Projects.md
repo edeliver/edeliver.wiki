@@ -28,13 +28,13 @@ In addition __[auto-versioning](https://github.com/boldpoker/edeliver/wiki/Auto-
   end
 
   def append_revision(version) do
-    "#{version}+#{revision}"
+    "#{version}+#{revision()}"
   end
 
   defp revision() do
     System.cmd("git", ["rev-parse", "--short", "HEAD"])
     |> elem(0)
-    |> String.rstrip
+    |> String.trim_trailing
   end
 ```
 
