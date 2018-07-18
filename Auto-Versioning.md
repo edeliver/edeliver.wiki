@@ -33,7 +33,7 @@ Notice: This feature cannot be used in conjunction with the `--skip-mix-clean` c
   mix edeliver build upgrade --auto-version=build-date
   # creates version 1.0.0+20160414
   mix edeliver build upgrade --auto-version=build-date+time
-  # creates version 1.0.0+20160414+210143
+  # creates version 1.0.0+20160414-210143
   mix edeliver build upgrade --auto-version=git-revision+build-date
   # creates version 1.0.0+82a5834-20160414
   MIX_ENV=staging mix edeliver build release --auto-version=mix-env+git-revision
