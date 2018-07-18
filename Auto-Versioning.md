@@ -32,6 +32,8 @@ Notice: This feature cannot be used in conjunction with the `--skip-mix-clean` c
   # creates version 1.0.0+82a5834
   mix edeliver build upgrade --auto-version=build-date
   # creates version 1.0.0+20160414
+  mix edeliver build upgrade --auto-version=build-date+time
+  # creates version 1.0.0+20160414+210143
   mix edeliver build upgrade --auto-version=git-revision+build-date
   # creates version 1.0.0+82a5834-20160414
   MIX_ENV=staging mix edeliver build release --auto-version=mix-env+git-revision
@@ -54,6 +56,7 @@ To append metadata permanentely you can set the `AUTO_VERSION` configuration var
   * `[git-]branch` Appends the current branch that is built.
   * `[git-]branch-unless-master` Appends the current branch that is built but only unless it is the master branch.
   * `[build-]date` Appends the build date as YYYYMMDD.
+  * `[build-]time` Appends the build time as HHMMSS.
   * `[git-]commit-count[-all[-branches]` Appends the number of commits across all branches.
     Allows edeliver to detect which version is newer if it is appended as first metadata to
     the release version.
