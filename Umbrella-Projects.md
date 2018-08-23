@@ -59,7 +59,7 @@ This should be done for all umbrella projects to be able to generate upgrade ins
   defp revision() do
     System.cmd("git", ["rev-parse", "--short", "HEAD"])
     |> elem(0)
-    |> String.rstrip
+    |> String.trim_trailing
   end
 ```
 
