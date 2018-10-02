@@ -47,8 +47,13 @@ __Other__ pre- / post**hooks** are:
 | `pre_erlang_clean_compile()`        | before `-----> Compiling sources`                                   |
 | `post_erlang_clean_compile()`       | after  `-----> Compiling sources`                                   |
 | `pre_relx_generate_relup()`         | before `-----> Generating relup to version xyz` (__upgrades only__) |
+| `post_relx_generate_relup()`        | after  `-----> Generating relup to version xyz` (__upgrades only__) |
+| `pre_upgrade_release()`             | before  `-----> Upgrading release to xyz` (__upgrades only__)       |
 | `post_upgrade_release()`            | after  `-----> Upgrading release to xyz` (__upgrades only__)        |
 | `pre_erlang_generate_release()`     | before `-----> Generating release`                                  |
+| `post_erlang_generate_release()`    | after  `-----> Generating release`                                  |
+| `pre_start_deployed_release()`      | before `-----> Starting deployed release`                           |
+| `post_start_deployed_release()`     | after  `-----> Starting deployed release`                           |
 | `post_extract_release_archive()`    | after  `-----> Extracting archive xyz`                              |
 
 If you want to run your task also during development, use an [exrm](https://github.com/bitwalker/exrm) [plugin](http://hexdocs.pm/exrm/ReleaseManager.Plugin.html). 
