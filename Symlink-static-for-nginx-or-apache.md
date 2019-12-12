@@ -12,7 +12,7 @@ post_upgrade_release() {
 symlink_static(){
   status "running post update!"
   __remote "
-    ln -sfn $DELIVER_TO$APP/lib/$APP$RELEASE-$VERSION/priv/static $DELIVER_TO$APP/static
+    ln -sfn $DELIVER_TO$APP/lib/$APP$RELEASE-$VERSION/priv/static $DELIVER_TO/$APP/static
   "
 }
 ```
