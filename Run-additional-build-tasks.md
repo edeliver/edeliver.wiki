@@ -32,7 +32,7 @@ e.g. like that:
 
 `$SILENCE` redirects the output to `/dev/null` unless `--verbose` option is used.
 
-After that any command can be invoked to execute additional build tasks, e.g. like `phoenix.digest` or `npm install`.
+After that any command can be invoked to execute additional build tasks, e.g. like `phx.digest` or `npm install`.
 
 __Other__ pre- / post**hooks** are:
 
