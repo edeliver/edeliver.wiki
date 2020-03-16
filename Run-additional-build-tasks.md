@@ -1,4 +1,4 @@
-### Run additional tasks like `phoenix.digest` or `npm install` when building
+### Run additional tasks like `phx.digest` or `npm install` when building
 
 
 You can __run additional tasks on the build host__ like `phoenix.digest` or `npm install` by adding
@@ -14,9 +14,9 @@ e.g. like that:
       set -e # fail if any command fails (recommended)
       cd '$BUILD_AT' # enter the build directory on the build host (required)
       # prepare something
-      mkdir -p priv/static # required by the phoenix.digest task
+      mkdir -p priv/static # required by the phx.digest task
       # run your custom task
-      APP='$APP' MIX_ENV='$TARGET_MIX_ENV' $MIX_CMD phoenix.digest $SILENCE
+      APP='$APP' MIX_ENV='$TARGET_MIX_ENV' $MIX_CMD phx.digest $SILENCE
     "
   }
 ```
