@@ -7,7 +7,7 @@ edeliver also provides support for docker containers. It provides
   2. building a docker image which contains the release and can run the release as a docker container.
 
 ### Building in a Docker Container
-To build the release in a docker container (1.), `BUILD_HOST="docker"` must be set and optionally the `DOCKER_BUILD_IMAGE` which will be pulled and used to build the release, similar to a build host and should contain all tools needed. [elixir:1.13.3](https://hub.docker.com/_/elixir) is the default `DOCKER_BUILD_IMAGE`.
+To build the release in a docker container (1.), `BUILD_HOST="docker"` must be set and optionally the `DOCKER_BUILD_IMAGE` which will be pulled and used to build the release, similar to a build host and should contain all tools needed. [elixir:1.13.3](https://hub.docker.com/_/elixir) is the default `DOCKER_BUILD_IMAGE` but you could also use [existing extended images](https://hub.docker.com/r/enpedasi/nodejs-phoenix), e.g. to build a [phoenix](https://phoenixframework.org/) app or build an own docker image containing everything required by your app.
 
 ### Building a Docker Image
 To also embed the built release into a docker image (2.), edeliver needs to be configured to use a docker registry as release store by setting it e.g. like this in the `.deliver/config` file: `RELEASE_STORE="docker://<account-name>/<release-image-name>`, e.g. `docker://edeliver/echo-server` or `docker://eu.gcr.io/edeliver/echo-server`.
