@@ -43,13 +43,13 @@ DOCKER_OPTS="--publish 8080"
 # Links or actually mounts the vm.args file from the (deploy) host 
 # into the container at /$APP/releases/$VERSION/vm.args
 # It configures the erlang / elixir node and could load e.g. additional
-# config from the host with --config /etc/my-app/sys.config
-# In that case /etc/my-app should also be mounted into the container,
+# config from the host with --config /etc/echo-server/sys.config
+# In that case /etc/echo-server/ should also be mounted into the container,
 # see below ↓
-LINK_VM_ARGS="/etc/my-app/vm.args"
+LINK_VM_ARGS="/etc/echo-server/vm.args"
 
 # mount also configs into the container
-DOCKER_OPTS+=" --mount type=bind,source=/etc/my-app,target=/etc/my-app"
+DOCKER_OPTS+=" --mount type=bind,source=/etc/echo-server,target=/etc/echo-server"
 ```
 
 ### Building in a Docker Container
