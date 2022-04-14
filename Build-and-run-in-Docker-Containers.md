@@ -6,6 +6,52 @@ edeliver also provides support for docker containers. It provides
   1. building in a docker container, which makes the need of a build host obsolete and …
   2. building a docker image which contains the release and can run the release as a docker container.
 
+### Example Config with Docker Support
+
+```sh
+#./deliver/config
+
+# Enable building in a docker container
+BUILD_HOST="docker"
+
+# Use this image to build the release. It must contain
+# all build tools required to compile and build the release
+DOCKER_BUILD_IMAGE="elixir:1.13.3" # default
+
+# Enable embedding the release in a docker image. The
+# release will be embedded into a docker image with this
+# name and the release version as tag. Use the `--push` flag
+# as edeliver command line arg or push it manually with
+# `docker push edeliver/echo-server:<version>`.
+RELEASE_STORE="docker://edeliver/echo-server"
+
+# The image which is used to create the final release image
+# specified in RELEASE_STORE which can be deployed. It should
+# contain anything which is required during runtime. The default
+# image just contains open ssl and expects that the erts is 
+# embedded into the release.
+DOCKER_RELEASE_BASE_IMAGE="edeliver/release-base:1.0" # default
+
+# Runtime configuration if the default edeliver container start
+# script is used which is deployed on `edeliver deploy release`
+# command
+
+# Forward port 8080 from the host to the container or any other
+# port(s) your app exposes
+DOCKER_OPTS="--publish 8080"
+
+# Links or actually mounts the vm.args file from the (deploy) host 
+# into the container at /$APP/releases/$VERSION/vm.args
+# It configures the erlang / elixir node and could load e.g. additional
+# config from the host with --config /etc/my-app/sys.config
+# In that case /etc/my-app should also be mounted into the container,
+# see below ↓
+LINK_VM_ARGS="/etc/my-app/vm.args"
+
+# mount also configs into the container
+DOCKER_OPTS+=" --mount type=bind,source=/etc/my-app,target=/etc/my-app"
+```
+
 ### Building in a Docker Container
 To build the release in a docker container (1.), `BUILD_HOST="docker"` must be set and optionally the `DOCKER_BUILD_IMAGE` which will be pulled and used to build the release, similar to a build host and should contain all tools needed. [elixir:1.13.3](https://hub.docker.com/_/elixir) is the default `DOCKER_BUILD_IMAGE` but you could also use [existing extended images](https://hub.docker.com/r/enpedasi/nodejs-phoenix), e.g. to build a [phoenix](https://phoenixframework.org/) app or build an own docker image containing everything required by your app.
 
